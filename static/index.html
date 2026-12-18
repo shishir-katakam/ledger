@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ledger · Project memory</title>
+    <link rel="icon" href="/static/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/static/common.css" />
+    <link rel="stylesheet" href="/static/style.css" />
+    <script src="/static/common.js" defer></script>
+    <script src="/static/client.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <svg viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg" fill="none">
+          <path
+            stroke="#acf5c6"
+            stroke-width="2.8"
+            stroke-linejoin="round"
+            d="M18 3 33 11 18 19 3 11zM3 17.5l15 8 15-8M3 24l15 8 15-8"
+          />
+        </svg>
+        Ledger
+      </div>
+      <button id="project" class="row">
+        <svg aria-hidden="true" class="icon"><use href="/static/icons.svg#folder" /></svg>
+        <span id="space">Atlas</span>
+        <svg aria-hidden="true" class="icon"><use href="/static/icons.svg#chevrons-up-down" /></svg>
+      </button>
+      <div id="find" class="grow row">
+        <svg aria-hidden="true" class="icon"><use href="/static/icons.svg#search" /></svg>
+        <input
+          id="query"
+          aria-label="Search memories"
+          autocomplete="off"
+          placeholder="Search memories or ask a question…"
+          maxlength="400"
+        />
+        <kbd>/</kbd>
+      </div>
+      <div class="row end">
+        <button id="extract" aria-label="Import notes" class="outline">
+          <svg aria-hidden="true" class="icon"><use href="/static/icons.svg#notebook-pen" /></svg>
+          <span class="desktop">Import notes</span>
+        </button>
+        <button id="new" aria-label="Add memory" class="primary">
+          <svg aria-hidden="true" class="icon"><use href="/static/icons.svg#plus" /></svg>
+          <span>Add memory</span>
+        </button>
+        <button id="account" title="Workspace"></button>
+      </div>
+    </header>
+    <div class="mobile">
+      <button id="mobilefilter">
+        <svg aria-hidden="true" class="icon"><use href="/static/icons.svg#list-filter" /></svg>
+        Filter
+      </button>
+      <button id="mobiletime">
+        <svg aria-hidden="true" class="icon"><use href="/static/icons.svg#history" /></svg>
+        History
+      </button>
+      <button id="mobileexport">
+        <svg aria-hidden="true" class="icon"><use href="/static/icons.svg#download" /></svg>
+        Export
+      </button>
+    </div>
+
+    <div class="outer">
+      <nav>
+        <div class="stack links">
+          <button class="active" id="browse">
+            <svg aria-hidden="true" class="icon"><use href="/static/icons.svg#orbit" /></svg>
+            Memories
+            <span class="badge" id="count"></span>
+          </button>
+          <button id="compose">
+            <svg aria-hidden="true" class="icon"><use href="/static/icons.svg#layers-2" /></svg>
+            Context builder
+          </button>
+          <button id="timeline">
+            <svg aria-hidden="true" class="icon"><use href="/static/icons.svg#history" /></svg>
+            Time travel
+          </button>
+        </div>
+        <div class="label">Collections</div>
+        <div class="stack links" id="categories"></div>
+        <div class="grow"></div>
+        <button class="row" id="export">
+          <svg aria-hidden="true" class="icon"><use href="/static/icons.svg#download" /></svg>
+          Export snapshot
+        </button>
+        <div class="info">
+          <div class="row">
+            <svg aria-hidden="true" class="icon"><use href="/static/icons.svg#cpu" /></svg>
+            Local encoder
+          </div>
+          <small>MiniLM · 384 dimensions</small>
+        </div>
+      </nav>
+      <main class="enter">
+        <div class="between top">
+          <div>
+            <h1 id="title">Memory map</h1>
+            <p id="subtitle"></p>
+          </div>
+          <div class="row segment">
+            <button id="map" aria-label="Map" class="active">
+              <svg aria-hidden="true" class="icon"><use href="/static/icons.svg#waypoints" /></svg>
+              <span class="desktop">Map</span>
+            </button>
+            <button id="list" aria-label="List">
+              <svg aria-hidden="true" class="icon"><use href="/static/icons.svg#list" /></svg>
+              <span class="desktop">List</span>
+            </button>
+          </div>
+        </div>
+        <div id="snapshot" hidden class="between"></div>
+        <section class="canvas" id="canvas" aria-label="Interactive memory map">
+          <div class="plane" id="plane"></div>
+          <div class="between mapfoot">
+            <div id="mapPages" class="row segment" hidden>
+              <button id="prevGroup" aria-label="Previous memories">
+                <svg aria-hidden="true" class="icon">
+                  <use href="/static/icons.svg#arrow-left" />
+                </svg>
+              </button>
+              <span id="mapRange" aria-live="polite"></span>
+              <button id="nextGroup" aria-label="Next memories">
+                <svg aria-hidden="true" class="icon">
+                  <use href="/static/icons.svg#arrow-right" />
+                </svg>
+              </button>
+            </div>
+            <small id="mapHint" class="row">
+              <svg aria-hidden="true" class="icon"><use href="/static/icons.svg#move" /></svg>
+              Drag to pan
+            </small>
+            <div class="row segment">
+              <button id="out" aria-label="Zoom out">
+                <svg aria-hidden="true" class="icon"><use href="/static/icons.svg#minus" /></svg>
+              </button>
+              <button id="fit" title="Reset view" aria-label="Reset view">
+                <svg aria-hidden="true" class="icon"><use href="/static/icons.svg#scan" /></svg>
+              </button>
+              <button id="in" aria-label="Zoom in">
+                <svg aria-hidden="true" class="icon"><use href="/static/icons.svg#plus" /></svg>
+              </button>
+            </div>
+          </div>
+        </section>
+        <section class="stack" id="listview" hidden aria-label="Memories"></section>
+        <div class="between bottom">
+          <small id="legend"></small>
+          <button class="outline" id="pack">
+            <svg aria-hidden="true" class="icon"><use href="/static/icons.svg#layers-2" /></svg>
+            Build context
+            <svg aria-hidden="true" class="icon">
+              <use href="/static/icons.svg#arrow-up-right" />
+            </svg>
+          </button>
+        </div>
+      </main>
+      <aside id="inspector" class="enter"></aside>
+    </div>
+    <dialog id="dialog" aria-labelledby="modaltitle">
+      <div class="between" id="modalhead">
+        <h2 id="modaltitle"></h2>
+        <button id="close" aria-label="Close" class="iconbtn">
+          <svg aria-hidden="true" class="icon"><use href="/static/icons.svg#x" /></svg>
+        </button>
+      </div>
+      <div id="content" class="stack"></div>
+      <p id="issue" role="alert"></p>
+    </dialog>
+    <div role="status" id="notice"></div>
+  </body>
+</html>

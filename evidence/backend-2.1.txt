@@ -1,0 +1,37 @@
+test_abuse_throttle (test_app.Common.test_abuse_throttle) ... ok
+test_backup_restore (test_app.Common.test_backup_restore) ... ok
+test_disabling_demo_revokes_guest_access (test_app.Common.test_disabling_demo_revokes_guest_access) ... ok
+test_guest_delete (test_app.Common.test_guest_delete) ... ok
+test_invalid_payload (test_app.Common.test_invalid_payload) ... ok
+test_login_and_logout (test_app.Common.test_login_and_logout) ... ok
+test_metrics (test_app.Common.test_metrics) ... ok
+test_origin (test_app.Common.test_origin) ... ok
+test_password_change_revokes_all_sessions (test_app.Common.test_password_change_revokes_all_sessions) ... ok
+test_password_not_logged_in_validation (test_app.Common.test_password_not_logged_in_validation) ... ok
+test_private_cache_and_asset_revalidation (test_app.Common.test_private_cache_and_asset_revalidation) ... ok
+test_readiness (test_app.Common.test_readiness) ... ok
+test_session_expiry (test_app.Common.test_session_expiry) ... ok
+test_successful_auth_clears_account_strikes (test_app.Common.test_successful_auth_clears_account_strikes) ... ok
+test_absent_topic (test_app.Domain.test_absent_topic) ... ok
+test_comparison_is_owner_and_project_scoped (test_app.Domain.test_comparison_is_owner_and_project_scoped) ... ok
+test_compile_skips_history_scan (test_app.Domain.test_compile_skips_history_scan) ... ok
+test_concurrent_updates (test_app.Domain.test_concurrent_updates) ... ok
+test_empty_update_batch_rejected_before_inference (test_app.Domain.test_empty_update_batch_rejected_before_inference) ... ok
+test_exact_packing_boundaries (test_app.Domain.test_exact_packing_boundaries) ... ok
+test_forgotten_entries_never_reappear_in_comparison (test_app.Domain.test_forgotten_entries_never_reappear_in_comparison) ... ok
+test_future_revisions_excluded_from_snapshot_history_search_and_context (test_app.Domain.test_future_revisions_excluded_from_snapshot_history_search_and_context) ... ok
+test_history (test_app.Domain.test_history) ... ok
+test_isolation (test_app.Domain.test_isolation) ... ok
+test_proposals (test_app.Domain.test_proposals) ... ok
+test_retrieval (test_app.Domain.test_retrieval) ... ok
+test_review_verifies_bytes_revisions_sources_and_budget (test_app.Domain.test_review_verifies_bytes_revisions_sources_and_budget) ... ok
+test_search_does_not_pack_token_output (test_app.Domain.test_search_does_not_pack_token_output) ... ok
+test_skipped_item_does_not_block_smaller_one (test_app.Domain.test_skipped_item_does_not_block_smaller_one) ... ok
+test_snapshot_read_only (test_app.Domain.test_snapshot_read_only) ... ok
+test_stale_batch (test_app.Domain.test_stale_batch) ... ok
+test_token_budget (test_app.Domain.test_token_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 6.182s
+
+OK

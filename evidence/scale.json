@@ -1,0 +1,72 @@
+{
+  "method": "Median of three run medians per version. Reversed order in round two. One warmup per disposable server. Timed loopback HTTP including JSON decoding. Excludes process startup, seeding and browser.",
+  "python": "3.12.16",
+  "scenario_sha256": "cc99ca6c86da51293f3b3ae9ea43201e64e2252f3a2493bc352f6189c8b12031",
+  "baseline_zip_sha256": "8c999dc47337bdfebc1434c8e51485c0e6219d397ab7072f5fb74e584720ffe1",
+  "median_v20_ms": 535.52,
+  "median_v21_ms": 29.65,
+  "baseline_runs": [
+    {
+      "app": "Ledger",
+      "workload": "240 memories, 8192-token context, varying queries",
+      "scenarios": 10,
+      "concurrency": 1,
+      "total_s": 5.69,
+      "median_ms": 535.52,
+      "p95_ms": 674.93,
+      "max_ms": 674.93
+    },
+    {
+      "app": "Ledger",
+      "workload": "240 memories, 8192-token context, varying queries",
+      "scenarios": 10,
+      "concurrency": 1,
+      "total_s": 4.69,
+      "median_ms": 455.03,
+      "p95_ms": 526.72,
+      "max_ms": 526.72
+    },
+    {
+      "app": "Ledger",
+      "workload": "240 memories, 8192-token context, varying queries",
+      "scenarios": 10,
+      "concurrency": 1,
+      "total_s": 7.3,
+      "median_ms": 639.52,
+      "p95_ms": 1035.6,
+      "max_ms": 1035.6
+    }
+  ],
+  "release_runs": [
+    {
+      "app": "Ledger",
+      "workload": "240 memories, 8192-token context, varying queries",
+      "scenarios": 10,
+      "concurrency": 1,
+      "total_s": 0.3,
+      "median_ms": 29.65,
+      "p95_ms": 40.9,
+      "max_ms": 40.9
+    },
+    {
+      "app": "Ledger",
+      "workload": "240 memories, 8192-token context, varying queries",
+      "scenarios": 10,
+      "concurrency": 1,
+      "total_s": 0.35,
+      "median_ms": 32.77,
+      "p95_ms": 56.16,
+      "max_ms": 56.16
+    },
+    {
+      "app": "Ledger",
+      "workload": "240 memories, 8192-token context, varying queries",
+      "scenarios": 10,
+      "concurrency": 1,
+      "total_s": 0.3,
+      "median_ms": 29.14,
+      "p95_ms": 40.02,
+      "max_ms": 40.02
+    }
+  ]
+}

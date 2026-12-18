@@ -1,0 +1,9 @@
+{
+  "app": "Ledger",
+  "scenarios": 80,
+  "concurrency": 6,
+  "total_s": 0.36,
+  "median_ms": 25.45,
+  "p95_ms": 41.3,
+  "max_ms": 47.1
+}

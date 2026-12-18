@@ -1,0 +1,11 @@
+Browser workflows and automated accessibility scans on the initial demo view.
+Empty brackets indicate zero findings in the automated scan.
+
+Ledger chromium 1440 axe []
+Ledger chromium 1440 PASS
+Ledger chromium 390 axe []
+Ledger chromium 390 PASS
+Ledger firefox 1440 axe []
+Ledger firefox 1440 PASS
+Ledger firefox 390 axe []
+Ledger firefox 390 PASS

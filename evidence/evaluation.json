@@ -1,0 +1,197 @@
+{
+  "n": 20,
+  "lexical_top1": 11,
+  "hybrid_top1": 20,
+  "hybrid_top3": 20,
+  "results": [
+    {
+      "split": "development",
+      "query": "Are inactive accounts removed automatically?",
+      "expected": "Retention",
+      "lexical": "Retention",
+      "hybrid": [
+        "Retention"
+      ]
+    },
+    {
+      "split": "development",
+      "query": "Which city will host early users?",
+      "expected": "Launch region",
+      "lexical": "Launch region",
+      "hybrid": [
+        "Launch region",
+        "Beta access"
+      ]
+    },
+    {
+      "split": "development",
+      "query": "How much do customers have to pay?",
+      "expected": "Pricing",
+      "lexical": "Launch region",
+      "hybrid": [
+        "Pricing"
+      ]
+    },
+    {
+      "split": "development",
+      "query": "What happens when a login invitation expires?",
+      "expected": "Authentication",
+      "lexical": "Launch region",
+      "hybrid": [
+        "Authentication"
+      ]
+    },
+    {
+      "split": "development",
+      "query": "Where do we keep uploaded assets?",
+      "expected": "Storage",
+      "lexical": "Pricing",
+      "hybrid": [
+        "Storage",
+        "Retention",
+        "Pricing"
+      ]
+    },
+    {
+      "split": "development",
+      "query": "How does the editor fit a small phone screen?",
+      "expected": "Mobile layout",
+      "lexical": "Launch region",
+      "hybrid": [
+        "Mobile layout"
+      ]
+    },
+    {
+      "split": "development",
+      "query": "Which fonts and colors are we using?",
+      "expected": "Visual system",
+      "lexical": "Launch region",
+      "hybrid": [
+        "Visual system"
+      ]
+    },
+    {
+      "split": "development",
+      "query": "Who gets invited to the pilot?",
+      "expected": "Beta access",
+      "lexical": "Launch region",
+      "hybrid": [
+        "Beta access"
+      ]
+    },
+    {
+      "split": "development",
+      "query": "passwordless email links",
+      "expected": "Authentication",
+      "lexical": "Authentication",
+      "hybrid": [
+        "Authentication"
+      ]
+    },
+    {
+      "split": "development",
+      "query": "PostgreSQL",
+      "expected": "Storage",
+      "lexical": "Storage",
+      "hybrid": [
+        "Storage"
+      ]
+    },
+    {
+      "split": "development",
+      "query": "visual system",
+      "expected": "Visual system",
+      "lexical": "Visual system",
+      "hybrid": [
+        "Visual system",
+        "Mobile layout"
+      ]
+    },
+    {
+      "split": "development",
+      "query": "private beta in Mumbai",
+      "expected": "Launch region",
+      "lexical": "Launch region",
+      "hybrid": [
+        "Launch region",
+        "Beta access",
+        "Pricing"
+      ]
+    },
+    {
+      "split": "additional",
+      "query": "Where are files persisted?",
+      "expected": "Storage",
+      "lexical": "Storage",
+      "hybrid": [
+        "Storage"
+      ]
+    },
+    {
+      "split": "additional",
+      "query": "Which market are we launching in?",
+      "expected": "Launch region",
+      "lexical": "Launch region",
+      "hybrid": [
+        "Launch region",
+        "Pricing"
+      ]
+    },
+    {
+      "split": "additional",
+      "query": "What happens to data after three months of inactivity?",
+      "expected": "Retention",
+      "lexical": "Retention",
+      "hybrid": [
+        "Retention",
+        "Pricing",
+        "Authentication"
+      ]
+    },
+    {
+      "split": "additional",
+      "query": "Which shade should our backgrounds be?",
+      "expected": "Visual system",
+      "lexical": "Launch region",
+      "hybrid": [
+        "Visual system"
+      ]
+    },
+    {
+      "split": "additional",
+      "query": "Do people need passwords to sign in?",
+      "expected": "Authentication",
+      "lexical": "Launch region",
+      "hybrid": [
+        "Authentication"
+      ]
+    },
+    {
+      "split": "additional",
+      "query": "What is the recurring fee?",
+      "expected": "Pricing",
+      "lexical": "Launch region",
+      "hybrid": [
+        "Pricing"
+      ]
+    },
+    {
+      "split": "additional",
+      "query": "Where are the controls on a smartphone?",
+      "expected": "Mobile layout",
+      "lexical": "Mobile layout",
+      "hybrid": [
+        "Mobile layout"
+      ]
+    },
+    {
+      "split": "additional",
+      "query": "How many designers will try the pre-release?",
+      "expected": "Beta access",
+      "lexical": "Beta access",
+      "hybrid": [
+        "Beta access"
+      ]
+    }
+  ]
+}
