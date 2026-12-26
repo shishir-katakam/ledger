@@ -2,7 +2,9 @@
 
 Capture decisions and sources, inspect changes over time and compile only the relevant current versions into a token-budgeted context file.
 
-**Release 2.2** · Independent, single-host application
+**Interface update 2.3** · Independent, single-host application
+
+The memory map now places the active revision on a brighter path. Select a topic to see its history, then use **Build context** to export the matching decisions. Motion follows your device’s reduced-motion setting.
 
 ## Quick start
 
@@ -63,6 +65,7 @@ python evaluate.py
 python -m pip install playwright==1.62.0
 python -m playwright install chromium firefox
 python browser_check.py
+python layout_check.py
 ```
 
 Set AXE to a local axe.min.js path before running the browser check to include automated accessibility scans. Browser checks exercise the main flow at desktop and mobile widths, check layout overflow at nine widths between 320 and 1440 CSS pixels, and use reduced motion on mobile.

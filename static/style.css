@@ -844,3 +844,71 @@ aside .label {
     margin: 4px 0 0 15px;
   }
 }
+
+/* Ink, opal and sea glass. The map is the working surface, not a background. */
+:root {
+  --bg:#091614; --paper:#0f201f; --line:#bddfda21; --ink:#f2f6f0;
+  --muted:#abc2bc; --accent:#adf4cf; --faint:#22413a;
+}
+body {background:radial-gradient(ellipse at 53% 15%,#1b3832,transparent 55%),var(--bg)}
+header,nav,aside {background:#0919158c;backdrop-filter:var(--frost);}
+header {background:#0d211ee0;}
+header button.primary, #find, #project, #pack, #revise, .segment, .segment button, nav button, .outline {
+  border-radius:18px;
+}
+#project {border:1px solid var(--line); background:#ffffff06;}
+#find {background:#05191088; border-color:#defef627; border-radius:22px}
+.brand {letter-spacing:-.065em}
+h1,#inspector h2 {letter-spacing:-.048em;line-height:1.08}
+#inspector h2 {font-size:clamp(27px,2.35vw,36px)}
+#inspector p {color:#ddede8}
+.links .active {box-shadow:inset 0 1px #c3fff31a;background:linear-gradient(130deg,#30534b99,#28534470)}
+#pack, #new {color:#062b21;background:linear-gradient(155deg,#d2ffe1,#8ce7be);box-shadow:inset 0 1px #fff9,0 4px 14px #09191320}
+#pack:hover,#new:hover {color:#071912;background:#dfffe8}
+.segment {background:#0513118c;border:1px solid #daffee26;backdrop-filter:blur(17px)}
+.segment .active {background:#304b42;color:#e5fff6;box-shadow:inset 0 1px #ffffff22}
+.canvas {
+  border-radius:28px;
+  background-color:#092622;
+  background-image:radial-gradient(#a7e7cd29 .8px,transparent 1px),radial-gradient(ellipse at 50% 44%,#45726540,transparent 59%),
+    radial-gradient(ellipse at 5% 100%,#21625466,transparent 48%),
+    radial-gradient(ellipse at 99% 0%,#294d6a55,transparent 55%),linear-gradient(145deg,#0e2824,#0e1e1e 50%,#0c2728);
+  background-size:22px 22px,auto,auto,auto,auto;
+  border:1px solid #b7ead52b;
+  box-shadow:0 16px 40px -20px #061412ab,inset 0 1px #ffffff14;
+}
+.canvas::before {
+  content:""; position:absolute; inset:10% 9% 17%; border-radius:50%;
+  border:1px solid #d3ffed10; box-shadow:0 0 0 34px #8cffe704,0 0 0 35px #97ffb408,0 0 0 72px #86ffc803,0 0 0 73px #a4d4ff0a;
+  pointer-events:none;
+}
+.wire {stroke:#79bbb1;stroke-width:1.25}
+.wire.hot {stroke:#b5ffda;stroke-width:2;stroke-dasharray:4 5;animation-duration:4s}
+.node .bubble,.hub .bubble {
+  background:radial-gradient(circle at 48% -10%,color-mix(in srgb,var(--cat) 38%,transparent),transparent 77%),#122724de;
+  box-shadow:inset 0 1px #fff4,0 0 0 4px #102625,0 8px 19px #00100c6b;
+  border:1px solid color-mix(in srgb,var(--cat) 55%,#223b30);
+}
+.node b,.hub b {border-radius:9px;background:#0b1d1bf2;font-size:12px; padding:4px 7px;}
+.hub .bubble {color:#112f29;background:linear-gradient(145deg,#e0ffea,#88e7be);box-shadow:inset 0 2px 3px #fff9,0 0 0 8px #a6ffdb1f,0 0 0 9px #a6ffdb26,0 0 63px 12px #76ffd738}
+.hub .icon {color:#103c2a;}
+.node.selected .bubble {background:var(--cat);box-shadow:inset 0 1px 3px #fff9,0 0 0 4px #0f2622,0 0 0 5px var(--cat),0 0 35px color-mix(in srgb,var(--cat) 32%,transparent)}
+.node.selected b {background:#071c18;}
+.item {border-radius:20px}
+.item.selected {background:#1c382f;box-shadow:inset 0 0 0 1px #97e7c277;}
+#versions {padding-top:6px}
+@media(min-width:1051px) {
+  #inspector {margin:21px 18px 21px 0; align-self:start;background:linear-gradient(150deg,#87b9aa18,#8eb7af09);border:1px solid #d6fff222;border-radius:28px;box-shadow:inset 0 1px #ffffff0a;}
+  main {padding-inline:21px}
+}
+@media(max-width:800px) {
+  .canvas {border-radius:23px;}
+  #project {border:0;padding-inline:4px;}
+  .mobile {background:#0d211e;}
+}
+@media(prefers-reduced-motion:no-preference) {
+  #inspector h2,#inspector p,.item,#versions>div {animation:arrive .32s var(--ease) both;}
+  .hub .bubble::after {content:"";position:absolute;inset:-5px;border-radius:50%;border:1px solid #8fefba77;animation:pulseHub 3s both 2;}
+  .hub .bubble {position:relative;}
+  @keyframes pulseHub {0%{opacity:0;scale:1}20%{opacity:.65}100%{scale:1.65;opacity:0}}
+}
